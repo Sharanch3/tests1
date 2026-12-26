@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📧 Production MailG
+# 📧 Production MailGuard
 
 ### A production-grade, MLOps-driven Spam Email Classification 
 <br/>
