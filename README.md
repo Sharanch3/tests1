@@ -1,6 +1,6 @@
 <div align="center">
  
-# 📧 Production MailGuard aPI
+# 📧 Production MailGuard 
 
 ### A production-grade, MLOps-driven Spam Email Classification API
 <br/>
